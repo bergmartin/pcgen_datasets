@@ -25,3 +25,9 @@ CLASS:Spellfire Hierophant	STARTSKILLPTS:2	CSKILL:Bluff|Concentration|Disguise|H
 7		ABILITY:Spellfire Hierophant Class Feature|AUTOMATIC|Spellfire Hierophant ~ Spellfire Reserve
 10		ABILITY:Spellfire Hierophant Class Feature|AUTOMATIC|Spellfire Hierophant ~ Spellfire Burst
 #
+
+# Class Name		Max Level
+CLASS:Runecaster.MOD	MAXLEVEL:NOLIMIT
+11:REPEATLEVEL:1								ADD:SPELLCASTER|Divine
+13:REPEATLEVEL:3	BONUS:ABILITYPOOL|Epic Runecaster Feat|1
+

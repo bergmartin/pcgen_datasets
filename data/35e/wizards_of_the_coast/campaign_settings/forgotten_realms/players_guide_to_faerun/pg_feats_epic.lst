@@ -1,7 +1,8 @@
 # Feat Name								Type				Required Ability				Required AL		Required Feat														Required Lvl		Required Skill				Req. Spell Type		Required Stat	Var. Min. Value			Define			Description																						Stackable?	Multiple?	Choose											Combat bonus						Add domain number			Bonus DR			Bonus to nb of slots			Modify VAR																				Source Page
 Epic Spellfire Wielder	CATEGORY:FEAT	TYPE:Epic															PREABILITY:2,CATEGORY=FEAT,Endurance,Spellfire Wielder				PRELEVEL:MIN=21		PRESKILL:1,Concentration=20																				DESC:You can store more spellfire energy than normal.											STACK:YES	MULT:YES	CHOOSE:NOCHOICE																																						BONUS:VAR|SpellfireChannelerIncreasedStorageConBonus|2|EpicSpellfireWielder.STACK		SOURCEPAGE:p.136	BENEFIT:For the purpose of determining your limit of stored spellfire energy levels, treat your Constitution score as if it were 4 points higher than it is.
 
-
+Epic Devotion	CATEGORY:FEAT	TYPE:Epic.EpicRunecaster	PREALIGN:Deity	PREABILITY:1,CATEGORY=FEAT,Iron Will	PRESTAT:1,WIS=21	DESC:Choose an alignment component (chaos, evil, good, or law) different from your own. You gain a +4 bonus on saves against spells of that alignment.	STACK:YES	MULT:YES	CHOOSE:STRING|Chaos|Evil|Good|Law	SOURCEPAGE:p.135	BENEFIT:You gain a +4 bonus on saving throws against spells of the chosen alignment component.
+Inscribe Epic Rune	CATEGORY:FEAT	TYPE:Epic.EpicRunecaster	PREABILITY:1,CATEGORY=FEAT,Inscribe Rune	PRESTAT:1,INT=19	PRESKILL:1,TYPE.Craft=24	DESC:You can inscribe runes of epic power.	SOURCEPAGE:p.137	BENEFIT:You can create runes that exceed the normal limits (with spell level higher than 10th or effective caster level above 20th).
 
 
 ###Block: Epic Classes Feat Pool
@@ -17,3 +18,28 @@ CATEGORY=FEAT|Exceptional Deflection.MOD			TYPE:SpellfireHierophant
 CATEGORY=FEAT|Fast Healing.MOD						TYPE:SpellfireHierophant
 CATEGORY=FEAT|Infinite Deflection.MOD				TYPE:SpellfireHierophant
 CATEGORY=FEAT|Reflect Arrows.MOD					TYPE:SpellfireHierophant
+
+# Epic Runecaster
+CATEGORY=FEAT|Automatic Quicken Spell.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Automatic Silent Spell.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Automatic Still Spell.MOD					TYPE:EpicRunecaster
+CATEGORY=FEAT|Bonus Domain.MOD							TYPE:EpicRunecaster
+CATEGORY=FEAT|Efficient Item Creation.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Enhance Spell.MOD							TYPE:EpicRunecaster
+CATEGORY=FEAT|Epic Skill Focus.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Epic Spell Focus.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Epic Spell Penetration.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Epic Spellcasting.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Epic Toughness.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Ignore Material Components.MOD			TYPE:EpicRunecaster
+CATEGORY=FEAT|Improved Alignment Based Casting.MOD		TYPE:EpicRunecaster
+CATEGORY=FEAT|Improved Combat Casting.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Improved Heighten Spell.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Improved Metamagic.MOD					TYPE:EpicRunecaster
+CATEGORY=FEAT|Improved Spell Capacity.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Intensify Spell.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Spell Stowaway.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Spontaneous Domain Access.MOD				TYPE:EpicRunecaster
+CATEGORY=FEAT|Spontaneous Spell.MOD						TYPE:EpicRunecaster
+CATEGORY=FEAT|Tenacious Magic.MOD						TYPE:EpicRunecaster
+
